@@ -22,38 +22,12 @@ import org.eclipse.keypop.calypso.crypto.legacysam.SystemKeyType
 public interface SecureWriteTransactionManager :
     WriteTransactionManager<SecureWriteTransactionManager> {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Plain Write
-   * Lock](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_preparePlainWriteLock)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Write SAM
+   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_prepareWriteSamParameters)
    *
    * @since 2.0.0
    */
-  public fun preparePlainWriteLock(
-      lockIndex: Byte,
-      lockParameters: Byte,
-      lockValue: ByteArray
-  ): SecureWriteTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Transfer
-   * Lock](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_prepareTransferLock)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareTransferLock(
-      lockIndex: Byte,
-      lockParameters: Byte
-  ): SecureWriteTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Transfer Lock
-   * Diversified](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_prepareTransferLockDiversified)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareTransferLockDiversified(
-      lockIndex: Byte,
-      lockParameters: Byte
-  ): SecureWriteTransactionManager
+  public fun prepareWriteSamParameters(parameters: ByteArray): SecureWriteTransactionManager
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Transfer System
@@ -122,10 +96,36 @@ public interface SecureWriteTransactionManager :
   ): SecureWriteTransactionManager
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Write SAM
-   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_prepareWriteSamParameters)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Transfer
+   * Lock](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_prepareTransferLock)
    *
    * @since 2.0.0
    */
-  public fun prepareWriteSamParameters(parameters: ByteArray): SecureWriteTransactionManager
+  public fun prepareTransferLock(
+      lockIndex: Byte,
+      lockParameters: Byte
+  ): SecureWriteTransactionManager
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Transfer Lock
+   * Diversified](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_prepareTransferLockDiversified)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareTransferLockDiversified(
+      lockIndex: Byte,
+      lockParameters: Byte
+  ): SecureWriteTransactionManager
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Plain Write
+   * Lock](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_SecureWriteTransactionManager_preparePlainWriteLock)
+   *
+   * @since 2.0.0
+   */
+  public fun preparePlainWriteLock(
+      lockIndex: Byte,
+      lockParameters: Byte,
+      lockValue: ByteArray
+  ): SecureWriteTransactionManager
 }

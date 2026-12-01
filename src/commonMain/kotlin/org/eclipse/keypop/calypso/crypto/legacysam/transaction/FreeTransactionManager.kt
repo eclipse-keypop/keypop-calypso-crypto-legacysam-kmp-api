@@ -21,35 +21,12 @@ import org.eclipse.keypop.calypso.crypto.legacysam.GetDataTag
  */
 public interface FreeTransactionManager : ReadTransactionManager<FreeTransactionManager> {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Export Target SAM Context
-   * For Async
-   * Transaction](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_exportTargetSamContextForAsyncTransaction)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Get
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_prepareGetData)
    *
    * @since 2.0.0
    */
-  public fun exportTargetSamContextForAsyncTransaction(): String
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Compute Card
-   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_prepareComputeCardCertificate)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareComputeCardCertificate(
-      commandId: Int,
-      data: LegacyCardCertificateComputationData
-  ): FreeTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Compute
-   * Signature](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_prepareComputeSignature)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareComputeSignature(
-      commandId: Int,
-      data: SignatureComputationData
-  ): FreeTransactionManager
+  public fun prepareGetData(tag: GetDataTag): FreeTransactionManager
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Generate Card
@@ -61,12 +38,15 @@ public interface FreeTransactionManager : ReadTransactionManager<FreeTransaction
   public fun prepareGenerateCardAsymmetricKeyPair(commandId: Int): FreeTransactionManager
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Get
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_prepareGetData)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Compute Card
+   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_prepareComputeCardCertificate)
    *
    * @since 2.0.0
    */
-  public fun prepareGetData(tag: GetDataTag): FreeTransactionManager
+  public fun prepareComputeCardCertificate(
+      commandId: Int,
+      data: LegacyCardCertificateComputationData
+  ): FreeTransactionManager
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Plain Write
@@ -81,6 +61,17 @@ public interface FreeTransactionManager : ReadTransactionManager<FreeTransaction
   ): FreeTransactionManager
 
   /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Compute
+   * Signature](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_prepareComputeSignature)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareComputeSignature(
+      commandId: Int,
+      data: SignatureComputationData
+  ): FreeTransactionManager
+
+  /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Verify
    * Signature](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_prepareVerifySignature)
    *
@@ -92,4 +83,13 @@ public interface FreeTransactionManager : ReadTransactionManager<FreeTransaction
       commandId: Int,
       data: SignatureVerificationData
   ): FreeTransactionManager
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Export Target SAM Context
+   * For Async
+   * Transaction](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_FreeTransactionManager_exportTargetSamContextForAsyncTransaction)
+   *
+   * @since 2.0.0
+   */
+  public fun exportTargetSamContextForAsyncTransaction(): String
 }

@@ -29,6 +29,51 @@ import org.eclipse.keypop.reader.CardReader
  */
 public interface LegacySamApiFactory {
   /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Legacy SAM
+   * Selection
+   * Extension](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createLegacySamSelectionExtension)
+   *
+   * @since 2.0.0
+   */
+  public fun createLegacySamSelectionExtension(): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Symmetric Crypto
+   * Card Transaction Manager
+   * Factory](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createSymmetricCryptoCardTransactionManagerFactory)
+   *
+   * @since 2.0.0
+   */
+  public fun createSymmetricCryptoCardTransactionManagerFactory(
+      samReader: CardReader,
+      sam: LegacySam
+  ): SymmetricCryptoCardTransactionManagerFactory
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Free Transaction
+   * Manager](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createFreeTransactionManager)
+   *
+   * @since 2.0.0
+   */
+  public fun createFreeTransactionManager(
+      samReader: CardReader,
+      sam: LegacySam
+  ): FreeTransactionManager
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Secure Write
+   * Transaction
+   * Manager](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createSecureWriteTransactionManager)
+   *
+   * @since 2.0.0
+   */
+  public fun createSecureWriteTransactionManager(
+      samReader: CardReader,
+      sam: LegacySam,
+      securitySettings: LegacySamSecuritySettings
+  ): SecureWriteTransactionManager
+
+  /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Async Transaction
    * Creator
    * Manager](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createAsyncTransactionCreatorManager)
@@ -52,49 +97,4 @@ public interface LegacySamApiFactory {
       sam: LegacySam,
       samCommands: String
   ): AsyncTransactionExecutorManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Free Transaction
-   * Manager](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createFreeTransactionManager)
-   *
-   * @since 2.0.0
-   */
-  public fun createFreeTransactionManager(
-      samReader: CardReader,
-      sam: LegacySam
-  ): FreeTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Legacy SAM
-   * Selection
-   * Extension](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createLegacySamSelectionExtension)
-   *
-   * @since 2.0.0
-   */
-  public fun createLegacySamSelectionExtension(): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Secure Write
-   * Transaction
-   * Manager](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createSecureWriteTransactionManager)
-   *
-   * @since 2.0.0
-   */
-  public fun createSecureWriteTransactionManager(
-      samReader: CardReader,
-      sam: LegacySam,
-      securitySettings: LegacySamSecuritySettings
-  ): SecureWriteTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Create Symmetric Crypto
-   * Card Transaction Manager
-   * Factory](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamApiFactory_createSymmetricCryptoCardTransactionManagerFactory)
-   *
-   * @since 2.0.0
-   */
-  public fun createSymmetricCryptoCardTransactionManagerFactory(
-      samReader: CardReader,
-      sam: LegacySam
-  ): SymmetricCryptoCardTransactionManagerFactory
 }

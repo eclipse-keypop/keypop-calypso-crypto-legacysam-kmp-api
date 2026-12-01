@@ -26,87 +26,23 @@ import org.eclipse.keypop.reader.selection.spi.BasicCardSelectionExtension
  */
 public interface LegacySamSelectionExtension : BasicCardSelectionExtension {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Get
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareGetData)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Unlock
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setUnlockData)
    *
    * @since 2.0.0
    */
-  public fun prepareGetData(tag: GetDataTag): LegacySamSelectionExtension
+  public fun setUnlockData(unlockData: String): LegacySamSelectionExtension
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read All Counters
-   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadAllCountersStatus)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Unlock Data For
+   * Product
+   * Type](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setUnlockDataForProductType)
    *
    * @since 2.0.0
    */
-  public fun prepareReadAllCountersStatus(): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Counter
-   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadCounterStatus)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareReadCounterStatus(counterNumber: Int): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read SAM
-   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadSamParameters)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareReadSamParameters(): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read System Key
-   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadSystemKeyParameters)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareReadSystemKeyParameters(
-      systemKeyType: SystemKeyType
-  ): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Work Key
-   * Parameters By KIF
-   * KVC](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadWorkKeyParametersByKifKvc)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareReadWorkKeyParametersByKifKvc(kif: Byte, kvc: Byte): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Work Key
-   * Parameters By Record
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadWorkKeyParametersByRecordNumber)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareReadWorkKeyParametersByRecordNumber(
-      recordNumber: Int
-  ): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Dynamic Unlock Data
-   * Provider](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setDynamicUnlockDataProvider)
-   *
-   * @since 2.0.0
-   */
-  public fun setDynamicUnlockDataProvider(
-      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProviderSpi,
-      targetSamReader: CardReader
-  ): LegacySamSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Dynamic Unlock Data
-   * Provider With Deferred
-   * Reader](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setDynamicUnlockDataProviderWithDeferredReader)
-   *
-   * @since 2.0.0
-   */
-  public fun setDynamicUnlockDataProviderWithDeferredReader(
-      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProviderSpi
+  public fun setUnlockDataForProductType(
+      unlockData: String,
+      productType: LegacySamProductType
   ): LegacySamSelectionExtension
 
   /**
@@ -132,22 +68,86 @@ public interface LegacySamSelectionExtension : BasicCardSelectionExtension {
   ): LegacySamSelectionExtension
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Unlock
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setUnlockData)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Dynamic Unlock Data
+   * Provider](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setDynamicUnlockDataProvider)
    *
    * @since 2.0.0
    */
-  public fun setUnlockData(unlockData: String): LegacySamSelectionExtension
+  public fun setDynamicUnlockDataProvider(
+      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProviderSpi,
+      targetSamReader: CardReader
+  ): LegacySamSelectionExtension
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Unlock Data For
-   * Product
-   * Type](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setUnlockDataForProductType)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Set Dynamic Unlock Data
+   * Provider With Deferred
+   * Reader](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_setDynamicUnlockDataProviderWithDeferredReader)
    *
    * @since 2.0.0
    */
-  public fun setUnlockDataForProductType(
-      unlockData: String,
-      productType: LegacySamProductType
+  public fun setDynamicUnlockDataProviderWithDeferredReader(
+      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProviderSpi
   ): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read SAM
+   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadSamParameters)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadSamParameters(): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read System Key
+   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadSystemKeyParameters)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadSystemKeyParameters(
+      systemKeyType: SystemKeyType
+  ): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Work Key
+   * Parameters By Record
+   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadWorkKeyParametersByRecordNumber)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadWorkKeyParametersByRecordNumber(
+      recordNumber: Int
+  ): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Work Key
+   * Parameters By KIF
+   * KVC](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadWorkKeyParametersByKifKvc)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadWorkKeyParametersByKifKvc(kif: Byte, kvc: Byte): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Counter
+   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadCounterStatus)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadCounterStatus(counterNumber: Int): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read All Counters
+   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareReadAllCountersStatus)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadAllCountersStatus(): LegacySamSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Get
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamSelectionExtension_prepareGetData)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareGetData(tag: GetDataTag): LegacySamSelectionExtension
 }

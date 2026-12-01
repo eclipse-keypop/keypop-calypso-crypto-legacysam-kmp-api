@@ -21,22 +21,6 @@ import org.eclipse.keypop.calypso.crypto.legacysam.SystemKeyType
  */
 public interface ReadTransactionManager<T : ReadTransactionManager<T>> : TransactionManager {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read All Counters
-   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadAllCountersStatus)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareReadAllCountersStatus(): T
-
-  /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Counter
-   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadCounterStatus)
-   *
-   * @since 2.0.0
-   */
-  public fun prepareReadCounterStatus(counterNumber: Int): T
-
-  /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read SAM
    * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadSamParameters)
    *
@@ -54,6 +38,15 @@ public interface ReadTransactionManager<T : ReadTransactionManager<T>> : Transac
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Work Key
+   * Parameters By Record
+   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadWorkKeyParametersByRecordNumber)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadWorkKeyParametersByRecordNumber(recordNumber: Int): T
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Work Key
    * Parameters By KIF
    * KVC](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadWorkKeyParametersByKifKvc)
    *
@@ -62,11 +55,18 @@ public interface ReadTransactionManager<T : ReadTransactionManager<T>> : Transac
   public fun prepareReadWorkKeyParametersByKifKvc(kif: Byte, kvc: Byte): T
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Work Key
-   * Parameters By Record
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadWorkKeyParametersByRecordNumber)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read Counter
+   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadCounterStatus)
    *
    * @since 2.0.0
    */
-  public fun prepareReadWorkKeyParametersByRecordNumber(recordNumber: Int): T
+  public fun prepareReadCounterStatus(counterNumber: Int): T
+
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Prepare Read All Counters
+   * Status](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_ReadTransactionManager_prepareReadAllCountersStatus)
+   *
+   * @since 2.0.0
+   */
+  public fun prepareReadAllCountersStatus(): T
 }
