@@ -1,0 +1,18 @@
+[versions]
+kotlin = "2.4.21"
+dokka = "2.3.0"
+spotless = "7.0.4"
+# Transcriptions whose interfaces this API extends: the Terminal Reader API and the Terminal
+# Calypso Card API. Each is synchronised on MAJOR.MINOR with its own specification, like every
+# Keypop API module.
+keypopReader = "3.0.0-SNAPSHOT"
+keypopCalypsoCard = "3.0.0-SNAPSHOT"
+
+[libraries]
+keypop-reader = { module = "org.eclipse.keypop:keypop-reader-kmp-api", version.ref = "keypopReader" }
+keypop-calypso-card = { module = "org.eclipse.keypop:keypop-calypso-card-kmp-api", version.ref = "keypopCalypsoCard" }
+
+[plugins]
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
