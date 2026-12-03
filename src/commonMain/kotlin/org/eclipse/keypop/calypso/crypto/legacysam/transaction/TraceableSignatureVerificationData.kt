@@ -38,7 +38,7 @@ public data class TraceableSignatureVerificationData(
     /** @since 2.0.0 */
     val samRevocationService: LegacySamRevocationServiceSpi? = null,
     /** @since 2.0.0 */
-    val busyMode: Boolean = true
+    val isBusyModeEnabled: Boolean = true
 ) : SignatureVerificationData {
 
   /**
@@ -58,7 +58,7 @@ public data class TraceableSignatureVerificationData(
         samTraceabilityMode == other.samTraceabilityMode &&
         traceabilityOffset == other.traceabilityOffset &&
         samRevocationService == other.samRevocationService &&
-        busyMode == other.busyMode
+        isBusyModeEnabled == other.isBusyModeEnabled
   }
 
   /** @since 2.0.0 */
@@ -71,7 +71,7 @@ public data class TraceableSignatureVerificationData(
     result = 31 * result + (samTraceabilityMode?.hashCode() ?: 0)
     result = 31 * result + traceabilityOffset.hashCode()
     result = 31 * result + (samRevocationService?.hashCode() ?: 0)
-    result = 31 * result + busyMode.hashCode()
+    result = 31 * result + isBusyModeEnabled.hashCode()
     return result
   }
 
@@ -91,5 +91,5 @@ public data class TraceableSignatureVerificationData(
           ", samTraceabilityMode=$samTraceabilityMode" +
           ", traceabilityOffset=$traceabilityOffset" +
           ", samRevocationService=$samRevocationService" +
-          ", busyMode=$busyMode)"
+          ", isBusyModeEnabled=$isBusyModeEnabled)"
 }

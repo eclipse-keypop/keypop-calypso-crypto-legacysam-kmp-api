@@ -34,7 +34,7 @@ public data class TraceableSignatureComputationData(
     /** @since 2.0.0 */
     val traceabilityOffset: Int = 0,
     /** @since 2.0.0 */
-    val busyMode: Boolean = true
+    val isBusyModeEnabled: Boolean = true
 ) : SignatureComputationData {
 
   /**
@@ -53,7 +53,7 @@ public data class TraceableSignatureComputationData(
         keyDiversifier.contentEquals(other.keyDiversifier) &&
         samTraceabilityMode == other.samTraceabilityMode &&
         traceabilityOffset == other.traceabilityOffset &&
-        busyMode == other.busyMode
+        isBusyModeEnabled == other.isBusyModeEnabled
   }
 
   /** @since 2.0.0 */
@@ -65,7 +65,7 @@ public data class TraceableSignatureComputationData(
     result = 31 * result + (keyDiversifier?.contentHashCode() ?: 0)
     result = 31 * result + (samTraceabilityMode?.hashCode() ?: 0)
     result = 31 * result + traceabilityOffset.hashCode()
-    result = 31 * result + busyMode.hashCode()
+    result = 31 * result + isBusyModeEnabled.hashCode()
     return result
   }
 
@@ -84,5 +84,5 @@ public data class TraceableSignatureComputationData(
           ", keyDiversifier=${keyDiversifier?.toHexString(HexFormat.UpperCase)}" +
           ", samTraceabilityMode=$samTraceabilityMode" +
           ", traceabilityOffset=$traceabilityOffset" +
-          ", busyMode=$busyMode)"
+          ", isBusyModeEnabled=$isBusyModeEnabled)"
 }

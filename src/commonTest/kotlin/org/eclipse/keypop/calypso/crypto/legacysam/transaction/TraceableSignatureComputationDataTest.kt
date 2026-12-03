@@ -34,7 +34,7 @@ internal class TraceableSignatureComputationDataTest {
     assertNull(subject.keyDiversifier)
     assertNull(subject.samTraceabilityMode)
     assertEquals(0, subject.traceabilityOffset)
-    assertTrue(subject.busyMode)
+    assertTrue(subject.isBusyModeEnabled)
   }
 
   @Test
