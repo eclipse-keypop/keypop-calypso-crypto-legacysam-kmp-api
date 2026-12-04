@@ -12,18 +12,18 @@
 package org.eclipse.keypop.calypso.crypto.legacysam.spi
 
 /**
- * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy SAM Revocation
- * Service
- * SPI](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamRevocationServiceSpi)
+ * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy SAM Dynamic Unlock
+ * Data
+ * Provider](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamDynamicUnlockDataProvider)
  *
  * @since 2.0.0
  */
-public interface LegacySamRevocationServiceSpi {
+public interface LegacySamDynamicUnlockDataProvider {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Is SAM
-   * Revoked](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamRevocationServiceSpi_isSamRevoked)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Provide Unlock
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamDynamicUnlockDataProvider_provideUnlockData)
    *
    * @since 2.0.0
    */
-  public fun isSamRevoked(serialNumber: ByteArray, counterValue: Int): Boolean
+  public fun provideUnlockData(samSerialNumber: ByteArray, samChallenge: ByteArray): ByteArray
 }

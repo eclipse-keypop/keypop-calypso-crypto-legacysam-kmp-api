@@ -135,89 +135,87 @@ public interface LegacySam : SmartCard {
   public fun getSamParameters(): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get System Key
-   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSystemKeyParameters)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, System Key
+   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_systemKeyParameters)
    *
    * @since 2.0.0
    */
-  public fun getSystemKeyParameters(systemKeyType: SystemKeyType): KeyParameters?
+  public fun systemKeyParameters(systemKeyType: SystemKeyType): KeyParameters?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get System Key Parameters
-   * Raw
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSystemKeyParametersRawData)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, System Key Parameters Raw
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_systemKeyParametersRawData)
    *
    * @since 2.0.0
    */
-  public fun getSystemKeyParametersRawData(systemKeyType: SystemKeyType): ByteArray?
+  public fun systemKeyParametersRawData(systemKeyType: SystemKeyType): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Work Key Parameters By
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Work Key Parameters By
    * Record
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getWorkKeyParametersByRecordNumber)
+   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_workKeyParametersByRecordNumber)
    *
    * @since 2.0.0
    */
-  public fun getWorkKeyParametersByRecordNumber(recordNumber: Int): KeyParameters?
+  public fun workKeyParametersByRecordNumber(recordNumber: Int): KeyParameters?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Work Key Parameters
-   * Raw Data By Record
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getWorkKeyParametersRawDataByRecordNumber)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Work Key Parameters Raw
+   * Data By Record
+   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_workKeyParametersRawDataByRecordNumber)
    *
    * @since 2.0.0
    */
-  public fun getWorkKeyParametersRawDataByRecordNumber(recordNumber: Int): ByteArray?
+  public fun workKeyParametersRawDataByRecordNumber(recordNumber: Int): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Work Key Parameters By
-   * KIF
-   * KVC](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getWorkKeyParametersByKifKvc)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Work Key Parameters By KIF
+   * KVC](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_workKeyParametersByKifKvc)
    *
    * @since 2.0.0
    */
-  public fun getWorkKeyParametersByKifKvc(kif: Byte, kvc: Byte): KeyParameters?
+  public fun workKeyParametersByKifKvc(kif: Byte, kvc: Byte): KeyParameters?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Work Key Parameters
-   * Raw Data By KIF
-   * KVC](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getWorkKeyParametersRawDataByKifKvc)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Work Key Parameters Raw
+   * Data By KIF
+   * KVC](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_workKeyParametersRawDataByKifKvc)
    *
    * @since 2.0.0
    */
-  public fun getWorkKeyParametersRawDataByKifKvc(kif: Byte, kvc: Byte): ByteArray?
+  public fun workKeyParametersRawDataByKifKvc(kif: Byte, kvc: Byte): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Key
-   * Pair](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getKeyPair)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Key
+   * Pair](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_keyPair)
    *
    * @since 2.0.0
    */
-  public fun getKeyPair(commandId: Int): ByteArray?
+  public fun keyPair(commandId: Int): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Computed Card
-   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getComputedCardCertificate)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Computed Card
+   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_computedCardCertificate)
    *
    * @since 2.0.0
    */
-  public fun getComputedCardCertificate(commandId: Int): ByteArray?
+  public fun computedCardCertificate(commandId: Int): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get
-   * Signature](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSignature)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * Signature](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_signature)
    *
    * @since 2.0.0
    */
-  public fun getSignature(commandId: Int): ByteArray?
+  public fun signature(commandId: Int): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Signed
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSignedData)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Signed
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_signedData)
    *
    * @since 2.0.0
    */
-  public fun getSignedData(commandId: Int): ByteArray?
+  public fun signedData(commandId: Int): ByteArray?
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Is Signature

@@ -13,8 +13,8 @@ package org.eclipse.keypop.calypso.crypto.legacysam.sam
 
 import org.eclipse.keypop.calypso.crypto.legacysam.GetDataTag
 import org.eclipse.keypop.calypso.crypto.legacysam.SystemKeyType
-import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamDynamicUnlockDataProviderSpi
-import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamStaticUnlockDataProviderSpi
+import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamDynamicUnlockDataProvider
+import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamStaticUnlockDataProvider
 import org.eclipse.keypop.reader.CardReader
 import org.eclipse.keypop.reader.selection.spi.BasicCardSelectionExtension
 
@@ -52,7 +52,7 @@ public interface LegacySamSelectionExtension : BasicCardSelectionExtension {
    * @since 2.0.0
    */
   public fun setStaticUnlockDataProvider(
-      staticUnlockDataProvider: LegacySamStaticUnlockDataProviderSpi,
+      staticUnlockDataProvider: LegacySamStaticUnlockDataProvider,
       targetSamReader: CardReader
   ): LegacySamSelectionExtension
 
@@ -64,7 +64,7 @@ public interface LegacySamSelectionExtension : BasicCardSelectionExtension {
    * @since 2.0.0
    */
   public fun setStaticUnlockDataProviderWithDeferredReader(
-      staticUnlockDataProvider: LegacySamStaticUnlockDataProviderSpi
+      staticUnlockDataProvider: LegacySamStaticUnlockDataProvider
   ): LegacySamSelectionExtension
 
   /**
@@ -74,7 +74,7 @@ public interface LegacySamSelectionExtension : BasicCardSelectionExtension {
    * @since 2.0.0
    */
   public fun setDynamicUnlockDataProvider(
-      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProviderSpi,
+      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProvider,
       targetSamReader: CardReader
   ): LegacySamSelectionExtension
 
@@ -86,7 +86,7 @@ public interface LegacySamSelectionExtension : BasicCardSelectionExtension {
    * @since 2.0.0
    */
   public fun setDynamicUnlockDataProviderWithDeferredReader(
-      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProviderSpi
+      dynamicUnlockDataProvider: LegacySamDynamicUnlockDataProvider
   ): LegacySamSelectionExtension
 
   /**

@@ -13,17 +13,17 @@ package org.eclipse.keypop.calypso.crypto.legacysam.spi
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy SAM Static Unlock
- * Data Provider
- * SPI](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamStaticUnlockDataProviderSpi)
+ * Data
+ * Provider](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamStaticUnlockDataProvider)
  *
  * @since 2.0.0
  */
-public interface LegacySamStaticUnlockDataProviderSpi {
+public interface LegacySamStaticUnlockDataProvider {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Unlock
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamStaticUnlockDataProviderSpi_getUnlockData)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Provide Unlock
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySamStaticUnlockDataProvider_provideUnlockData)
    *
    * @since 2.0.0
    */
-  public fun getUnlockData(samSerialNumber: ByteArray): ByteArray
+  public fun provideUnlockData(samSerialNumber: ByteArray): ByteArray
 }

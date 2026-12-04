@@ -11,7 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
-import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamRevocationServiceSpi
+import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamRevocationStatusProvider
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
@@ -36,7 +36,7 @@ public data class TraceableSignatureVerificationData(
     /** @since 2.0.0 */
     val traceabilityOffset: Int = 0,
     /** @since 2.0.0 */
-    val samRevocationService: LegacySamRevocationServiceSpi? = null,
+    val samRevocationStatusProvider: LegacySamRevocationStatusProvider? = null,
     /** @since 2.0.0 */
     val isBusyModeEnabled: Boolean = true
 ) : SignatureVerificationData {
@@ -57,7 +57,7 @@ public data class TraceableSignatureVerificationData(
         keyDiversifier.contentEquals(other.keyDiversifier) &&
         samTraceabilityMode == other.samTraceabilityMode &&
         traceabilityOffset == other.traceabilityOffset &&
-        samRevocationService == other.samRevocationService &&
+        samRevocationStatusProvider == other.samRevocationStatusProvider &&
         isBusyModeEnabled == other.isBusyModeEnabled
   }
 
@@ -70,7 +70,7 @@ public data class TraceableSignatureVerificationData(
     result = 31 * result + (keyDiversifier?.contentHashCode() ?: 0)
     result = 31 * result + (samTraceabilityMode?.hashCode() ?: 0)
     result = 31 * result + traceabilityOffset.hashCode()
-    result = 31 * result + (samRevocationService?.hashCode() ?: 0)
+    result = 31 * result + (samRevocationStatusProvider?.hashCode() ?: 0)
     result = 31 * result + isBusyModeEnabled.hashCode()
     return result
   }
@@ -90,6 +90,6 @@ public data class TraceableSignatureVerificationData(
           ", keyDiversifier=${keyDiversifier?.toHexString(HexFormat.UpperCase)}" +
           ", samTraceabilityMode=$samTraceabilityMode" +
           ", traceabilityOffset=$traceabilityOffset" +
-          ", samRevocationService=$samRevocationService" +
+          ", samRevocationStatusProvider=$samRevocationStatusProvider" +
           ", isBusyModeEnabled=$isBusyModeEnabled)"
 }
