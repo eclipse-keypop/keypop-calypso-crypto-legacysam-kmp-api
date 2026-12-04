@@ -63,12 +63,12 @@ public interface LegacySam : SmartCard {
   public fun getApplicationType(): Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Application Sub
-   * Type](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getApplicationSubType)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Application
+   * Subtype](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getApplicationSubtype)
    *
    * @since 2.0.0
    */
-  public fun getApplicationSubType(): Byte
+  public fun getApplicationSubtype(): Byte
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Software
