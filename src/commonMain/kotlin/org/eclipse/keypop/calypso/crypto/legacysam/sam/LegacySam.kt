@@ -23,116 +23,116 @@ import org.eclipse.keypop.reader.selection.spi.SmartCard
  */
 public interface LegacySam : SmartCard {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Product
-   * Type](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getProductType)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `productType`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_productType)
    *
    * @since 2.0.0
    */
-  public fun getProductType(): LegacySamProductType
+  public val productType: LegacySamProductType
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Product
-   * Info](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getProductInfo)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `productInfo`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_productInfo)
    *
    * @since 2.0.0
    */
-  public fun getProductInfo(): String
+  public val productInfo: String
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Serial
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSerialNumber)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `serialNumber`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_serialNumber)
    *
    * @since 2.0.0
    */
-  public fun getSerialNumber(): ByteArray
+  public val serialNumber: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get
-   * Platform](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getPlatform)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `platform`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_platform)
    *
    * @since 2.0.0
    */
-  public fun getPlatform(): Byte
+  public val platform: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Application
-   * Type](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getApplicationType)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `applicationType`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_applicationType)
    *
    * @since 2.0.0
    */
-  public fun getApplicationType(): Byte
+  public val applicationType: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Application
-   * Subtype](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getApplicationSubtype)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `applicationSubtype`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_applicationSubtype)
    *
    * @since 2.0.0
    */
-  public fun getApplicationSubtype(): Byte
+  public val applicationSubtype: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Software
-   * Issuer](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSoftwareIssuer)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `softwareIssuer`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_softwareIssuer)
    *
    * @since 2.0.0
    */
-  public fun getSoftwareIssuer(): Byte
+  public val softwareIssuer: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Software
-   * Version](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSoftwareVersion)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `softwareVersion`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_softwareVersion)
    *
    * @since 2.0.0
    */
-  public fun getSoftwareVersion(): Byte
+  public val softwareVersion: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Software
-   * Revision](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSoftwareRevision)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `softwareRevision`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_softwareRevision)
    *
    * @since 2.0.0
    */
-  public fun getSoftwareRevision(): Byte
+  public val softwareRevision: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get
-   * Counters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getCounters)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `counters`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_counters)
    *
    * @since 2.0.0
    */
-  public fun getCounters(): Map<Int, Int>
+  public val counters: Map<Int, Int>
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Counter
-   * Ceilings](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getCounterCeilings)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `counterCeilings`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_counterCeilings)
    *
    * @since 2.0.0
    */
-  public fun getCounterCeilings(): Map<Int, Int>
+  public val counterCeilings: Map<Int, Int>
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Counter Increment
-   * Accesses](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getCounterIncrementAccesses)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `counterIncrementAccesses`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_counterIncrementAccesses)
    *
    * @since 2.0.0
    */
-  public fun getCounterIncrementAccesses(): Map<Int, CounterIncrementAccess>
+  public val counterIncrementAccesses: Map<Int, CounterIncrementAccess>
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get CA
-   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getCaCertificate)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `caCertificate`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_caCertificate)
    *
    * @since 2.0.0
    */
-  public fun getCaCertificate(): ByteArray?
+  public val caCertificate: ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get SAM
-   * Parameters](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#op_LegacySam_getSamParameters)
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `samParameters`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#prop_LegacySam_samParameters)
    *
    * @since 2.0.0
    */
-  public fun getSamParameters(): ByteArray?
+  public val samParameters: ByteArray?
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, System Key
