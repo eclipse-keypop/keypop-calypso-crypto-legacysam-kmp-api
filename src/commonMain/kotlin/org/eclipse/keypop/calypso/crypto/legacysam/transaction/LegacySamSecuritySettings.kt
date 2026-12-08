@@ -21,8 +21,18 @@ import org.eclipse.keypop.reader.CardReader
  * @since 2.0.0
  */
 public data class LegacySamSecuritySettings(
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `samReader`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamSecuritySettings)
+     *
+     * @since 2.0.0
+     */
     val samReader: CardReader,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `controlSam`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamSecuritySettings)
+     *
+     * @since 2.0.0
+     */
     val controlSam: LegacySam
 )

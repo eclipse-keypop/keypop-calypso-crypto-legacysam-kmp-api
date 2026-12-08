@@ -18,12 +18,32 @@ package org.eclipse.keypop.calypso.crypto.legacysam.sam
  * @since 2.0.0
  */
 public data class KeyParameters(
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `kif`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_KeyParameters)
+     *
+     * @since 2.0.0
+     */
     val kif: Byte,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `kvc`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_KeyParameters)
+     *
+     * @since 2.0.0
+     */
     val kvc: Byte,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `algorithm`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_KeyParameters)
+     *
+     * @since 2.0.0
+     */
     val algorithm: Byte,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `parameterValues`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_KeyParameters)
+     *
+     * @since 2.0.0
+     */
     val parameterValues: Map<Int, Byte>
 )

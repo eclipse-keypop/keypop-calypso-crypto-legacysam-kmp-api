@@ -18,14 +18,39 @@ package org.eclipse.keypop.calypso.crypto.legacysam.sam
  * @since 2.0.0
  */
 public enum class LegacySamProductType {
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `SAM_C1`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamProductType)
+   *
+   * @since 2.0.0
+   */
   SAM_C1,
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `HSM_C1`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamProductType)
+   *
+   * @since 2.0.0
+   */
   HSM_C1,
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `SAM_S1E1`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamProductType)
+   *
+   * @since 2.0.0
+   */
   SAM_S1E1,
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `SAM_S1DX`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamProductType)
+   *
+   * @since 2.0.0
+   */
   SAM_S1DX,
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `UNKNOWN`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamProductType)
+   *
+   * @since 2.0.0
+   */
   UNKNOWN
 }

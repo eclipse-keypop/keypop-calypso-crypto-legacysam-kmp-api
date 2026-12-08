@@ -18,8 +18,18 @@ package org.eclipse.keypop.calypso.crypto.legacysam.transaction
  * @since 2.0.0
  */
 public enum class SamTraceabilityMode {
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `FULL_SERIAL_NUMBER`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_SamTraceabilityMode)
+   *
+   * @since 2.0.0
+   */
   FULL_SERIAL_NUMBER,
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `TRUNCATED_SERIAL_NUMBER`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_SamTraceabilityMode)
+   *
+   * @since 2.0.0
+   */
   TRUNCATED_SERIAL_NUMBER
 }

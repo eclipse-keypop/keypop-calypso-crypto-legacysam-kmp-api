@@ -18,6 +18,11 @@ package org.eclipse.keypop.calypso.crypto.legacysam
  * @since 2.0.0
  */
 public object LegacySamApiProperties {
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * `VERSION`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamApiProperties)
+   *
+   * @since 2.0.0
+   */
   public const val VERSION: String = "2.0"
 }

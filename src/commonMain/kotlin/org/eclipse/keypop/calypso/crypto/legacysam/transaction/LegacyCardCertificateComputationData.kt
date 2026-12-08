@@ -19,25 +19,75 @@ package org.eclipse.keypop.calypso.crypto.legacysam.transaction
  * @since 2.0.0
  */
 public data class LegacyCardCertificateComputationData(
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `cardPublicKey`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val cardPublicKey: ByteArray,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `startYear`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val startYear: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `startMonth`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val startMonth: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `startDay`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val startDay: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `endYear`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val endYear: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `endMonth`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val endMonth: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `endDay`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val endDay: Int,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `cardAid`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val cardAid: ByteArray,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `cardSerialNumber`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val cardSerialNumber: ByteArray,
-    /** @since 2.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * `cardStartupInfo`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
+     *
+     * @since 2.0.0
+     */
     val cardStartupInfo: ByteArray
 ) {
 
