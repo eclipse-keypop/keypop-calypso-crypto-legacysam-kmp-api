@@ -11,6 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
+import kotlin.jvm.JvmOverloads
 import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamRevocationStatusProvider
 
 /**
@@ -20,7 +21,9 @@ import org.eclipse.keypop.calypso.crypto.legacysam.spi.LegacySamRevocationStatus
  *
  * @since 2.0.0
  */
-public data class TraceableSignatureVerificationData(
+public data class TraceableSignatureVerificationData
+@JvmOverloads
+constructor(
     /** @since 2.0.0 */
     val data: ByteArray,
     /** @since 2.0.0 */
@@ -30,11 +33,11 @@ public data class TraceableSignatureVerificationData(
     /** @since 2.0.0 */
     val kvc: Byte,
     /** @since 2.0.0 */
-    val keyDiversifier: ByteArray? = null,
-    /** @since 2.0.0 */
     val samTraceabilityMode: SamTraceabilityMode? = null,
     /** @since 2.0.0 */
     val traceabilityOffset: Int = 0,
+    /** @since 2.0.0 */
+    val keyDiversifier: ByteArray? = null,
     /** @since 2.0.0 */
     val samRevocationStatusProvider: LegacySamRevocationStatusProvider? = null,
     /** @since 2.0.0 */
@@ -54,9 +57,9 @@ public data class TraceableSignatureVerificationData(
         signature.contentEquals(other.signature) &&
         kif == other.kif &&
         kvc == other.kvc &&
-        keyDiversifier.contentEquals(other.keyDiversifier) &&
         samTraceabilityMode == other.samTraceabilityMode &&
         traceabilityOffset == other.traceabilityOffset &&
+        keyDiversifier.contentEquals(other.keyDiversifier) &&
         samRevocationStatusProvider == other.samRevocationStatusProvider &&
         isBusyModeEnabled == other.isBusyModeEnabled
   }
@@ -67,9 +70,9 @@ public data class TraceableSignatureVerificationData(
     result = 31 * result + signature.contentHashCode()
     result = 31 * result + kif.hashCode()
     result = 31 * result + kvc.hashCode()
-    result = 31 * result + (keyDiversifier?.contentHashCode() ?: 0)
     result = 31 * result + (samTraceabilityMode?.hashCode() ?: 0)
     result = 31 * result + traceabilityOffset.hashCode()
+    result = 31 * result + (keyDiversifier?.contentHashCode() ?: 0)
     result = 31 * result + (samRevocationStatusProvider?.hashCode() ?: 0)
     result = 31 * result + isBusyModeEnabled.hashCode()
     return result
@@ -87,9 +90,9 @@ public data class TraceableSignatureVerificationData(
           ", signature=${signature.toHexString(HexFormat.UpperCase)}" +
           ", kif=$kif" +
           ", kvc=$kvc" +
-          ", keyDiversifier=${keyDiversifier?.toHexString(HexFormat.UpperCase)}" +
           ", samTraceabilityMode=$samTraceabilityMode" +
           ", traceabilityOffset=$traceabilityOffset" +
+          ", keyDiversifier=${keyDiversifier?.toHexString(HexFormat.UpperCase)}" +
           ", samRevocationStatusProvider=$samRevocationStatusProvider" +
           ", isBusyModeEnabled=$isBusyModeEnabled)"
 }

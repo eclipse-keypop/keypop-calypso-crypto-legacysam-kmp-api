@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, SAM
  * Revoked](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_SamRevoked)
  *
  * @since 2.0.0
  */
-public open class SamRevokedException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class SamRevokedException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

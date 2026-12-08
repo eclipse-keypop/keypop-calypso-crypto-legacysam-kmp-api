@@ -11,6 +11,8 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
  * Computation
@@ -18,7 +20,9 @@ package org.eclipse.keypop.calypso.crypto.legacysam.transaction
  *
  * @since 2.0.0
  */
-public data class TraceableSignatureComputationData(
+public data class TraceableSignatureComputationData
+@JvmOverloads
+constructor(
     /** @since 2.0.0 */
     val data: ByteArray,
     /** @since 2.0.0 */
@@ -26,13 +30,13 @@ public data class TraceableSignatureComputationData(
     /** @since 2.0.0 */
     val kvc: Byte,
     /** @since 2.0.0 */
-    val signatureSize: Int = 8,
-    /** @since 2.0.0 */
-    val keyDiversifier: ByteArray? = null,
-    /** @since 2.0.0 */
     val samTraceabilityMode: SamTraceabilityMode? = null,
     /** @since 2.0.0 */
     val traceabilityOffset: Int = 0,
+    /** @since 2.0.0 */
+    val signatureSize: Int = 8,
+    /** @since 2.0.0 */
+    val keyDiversifier: ByteArray? = null,
     /** @since 2.0.0 */
     val isBusyModeEnabled: Boolean = true
 ) : SignatureComputationData {
@@ -49,10 +53,10 @@ public data class TraceableSignatureComputationData(
     return data.contentEquals(other.data) &&
         kif == other.kif &&
         kvc == other.kvc &&
-        signatureSize == other.signatureSize &&
-        keyDiversifier.contentEquals(other.keyDiversifier) &&
         samTraceabilityMode == other.samTraceabilityMode &&
         traceabilityOffset == other.traceabilityOffset &&
+        signatureSize == other.signatureSize &&
+        keyDiversifier.contentEquals(other.keyDiversifier) &&
         isBusyModeEnabled == other.isBusyModeEnabled
   }
 
@@ -61,10 +65,10 @@ public data class TraceableSignatureComputationData(
     var result = data.contentHashCode()
     result = 31 * result + kif.hashCode()
     result = 31 * result + kvc.hashCode()
-    result = 31 * result + signatureSize.hashCode()
-    result = 31 * result + (keyDiversifier?.contentHashCode() ?: 0)
     result = 31 * result + (samTraceabilityMode?.hashCode() ?: 0)
     result = 31 * result + traceabilityOffset.hashCode()
+    result = 31 * result + signatureSize.hashCode()
+    result = 31 * result + (keyDiversifier?.contentHashCode() ?: 0)
     result = 31 * result + isBusyModeEnabled.hashCode()
     return result
   }
@@ -80,9 +84,9 @@ public data class TraceableSignatureComputationData(
           "data=${data.toHexString(HexFormat.UpperCase)}" +
           ", kif=$kif" +
           ", kvc=$kvc" +
-          ", signatureSize=$signatureSize" +
-          ", keyDiversifier=${keyDiversifier?.toHexString(HexFormat.UpperCase)}" +
           ", samTraceabilityMode=$samTraceabilityMode" +
           ", traceabilityOffset=$traceabilityOffset" +
+          ", signatureSize=$signatureSize" +
+          ", keyDiversifier=${keyDiversifier?.toHexString(HexFormat.UpperCase)}" +
           ", isBusyModeEnabled=$isBusyModeEnabled)"
 }

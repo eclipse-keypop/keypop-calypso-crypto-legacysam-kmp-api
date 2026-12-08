@@ -11,13 +11,17 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Basic Signature Verification
  * Data](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_BasicSignatureVerificationData)
  *
  * @since 2.0.0
  */
-public data class BasicSignatureVerificationData(
+public data class BasicSignatureVerificationData
+@JvmOverloads
+constructor(
     /** @since 2.0.0 */
     val data: ByteArray,
     /** @since 2.0.0 */

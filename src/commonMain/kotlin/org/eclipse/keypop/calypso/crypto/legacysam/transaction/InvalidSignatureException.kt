@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Invalid
  * Signature](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_InvalidSignature)
  *
  * @since 2.0.0
  */
-public open class InvalidSignatureException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class InvalidSignatureException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)
