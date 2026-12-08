@@ -19,14 +19,16 @@ package org.eclipse.keypop.calypso.crypto.legacysam
  */
 public enum class CounterIncrementAccess {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Counter Increment Access,
+   * row
    * `FREE_COUNTING_ENABLED`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_CounterIncrementAccess)
    *
    * @since 2.0.0
    */
   FREE_COUNTING_ENABLED,
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Counter Increment Access,
+   * row
    * `FREE_COUNTING_DISABLED`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_CounterIncrementAccess)
    *
    * @since 2.0.0

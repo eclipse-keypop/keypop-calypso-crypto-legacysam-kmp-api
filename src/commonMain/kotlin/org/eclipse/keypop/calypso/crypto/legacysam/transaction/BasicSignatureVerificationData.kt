@@ -23,35 +23,40 @@ public data class BasicSignatureVerificationData
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Basic Signature
+     * Verification Data, row
      * `data`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_BasicSignatureVerificationData)
      *
      * @since 2.0.0
      */
     val data: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Basic Signature
+     * Verification Data, row
      * `signature`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_BasicSignatureVerificationData)
      *
      * @since 2.0.0
      */
     val signature: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Basic Signature
+     * Verification Data, row
      * `kif`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_BasicSignatureVerificationData)
      *
      * @since 2.0.0
      */
     val kif: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Basic Signature
+     * Verification Data, row
      * `kvc`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_BasicSignatureVerificationData)
      *
      * @since 2.0.0
      */
     val kvc: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Basic Signature
+     * Verification Data, row
      * `keyDiversifier`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_BasicSignatureVerificationData)
      *
      * @since 2.0.0

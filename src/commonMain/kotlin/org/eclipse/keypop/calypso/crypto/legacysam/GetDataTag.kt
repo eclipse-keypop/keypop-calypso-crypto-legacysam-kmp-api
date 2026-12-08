@@ -19,7 +19,7 @@ package org.eclipse.keypop.calypso.crypto.legacysam
  */
 public enum class GetDataTag {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Get Data Tag, row
    * `CA_CERTIFICATE`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_GetDataTag)
    *
    * @since 2.0.0

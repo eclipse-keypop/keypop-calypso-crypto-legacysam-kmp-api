@@ -19,28 +19,28 @@ package org.eclipse.keypop.calypso.crypto.legacysam
  */
 public enum class SystemKeyType {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, System Key Type, row
    * `PERSONALIZATION`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_SystemKeyType)
    *
    * @since 2.0.0
    */
   PERSONALIZATION,
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, System Key Type, row
    * `KEY_MANAGEMENT`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_SystemKeyType)
    *
    * @since 2.0.0
    */
   KEY_MANAGEMENT,
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, System Key Type, row
    * `RELOADING`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_SystemKeyType)
    *
    * @since 2.0.0
    */
   RELOADING,
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, System Key Type, row
    * `AUTHENTICATION`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_SystemKeyType)
    *
    * @since 2.0.0

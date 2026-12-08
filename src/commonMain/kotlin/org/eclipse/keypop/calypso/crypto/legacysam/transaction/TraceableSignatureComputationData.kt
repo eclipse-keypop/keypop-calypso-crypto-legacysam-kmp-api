@@ -24,56 +24,64 @@ public data class TraceableSignatureComputationData
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `data`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0
      */
     val data: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `kif`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0
      */
     val kif: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `kvc`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0
      */
     val kvc: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `samTraceabilityMode`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0
      */
     val samTraceabilityMode: SamTraceabilityMode? = null,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `traceabilityOffset`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0
      */
     val traceabilityOffset: Int = 0,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `signatureSize`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0
      */
     val signatureSize: Int = 8,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `keyDiversifier`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0
      */
     val keyDiversifier: ByteArray? = null,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Traceable Signature
+     * Computation Data, row
      * `isBusyModeEnabled`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_TraceableSignatureComputationData)
      *
      * @since 2.0.0

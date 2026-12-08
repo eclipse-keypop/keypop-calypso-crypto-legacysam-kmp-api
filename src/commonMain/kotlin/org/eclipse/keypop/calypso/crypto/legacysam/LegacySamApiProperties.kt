@@ -19,7 +19,8 @@ package org.eclipse.keypop.calypso.crypto.legacysam
  */
 public object LegacySamApiProperties {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+   * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy SAM API Properties,
+   * row
    * `VERSION`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacySamApiProperties)
    *
    * @since 2.0.0

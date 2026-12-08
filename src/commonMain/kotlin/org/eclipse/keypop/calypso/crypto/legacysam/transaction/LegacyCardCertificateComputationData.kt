@@ -20,70 +20,80 @@ package org.eclipse.keypop.calypso.crypto.legacysam.transaction
  */
 public data class LegacyCardCertificateComputationData(
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `cardPublicKey`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val cardPublicKey: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `startYear`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val startYear: Int,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `startMonth`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val startMonth: Int,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `startDay`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val startDay: Int,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `endYear`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val endYear: Int,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `endMonth`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val endMonth: Int,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `endDay`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val endDay: Int,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `cardAid`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val cardAid: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `cardSerialNumber`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
      */
     val cardSerialNumber: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0,
+     * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Legacy Card Certificate
+     * Computation Data, row
      * `cardStartupInfo`](https://docs.terminal-api.calypsonet.org/calypso-crypto-legacysam/latest-2.0/#type_LegacyCardCertificateComputationData)
      *
      * @since 2.0.0
