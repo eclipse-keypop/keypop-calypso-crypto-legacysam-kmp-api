@@ -12,6 +12,7 @@
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
 import kotlin.jvm.JvmOverloads
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, SAM
@@ -21,4 +22,4 @@ import kotlin.jvm.JvmOverloads
  */
 public open class SamRevokedException
 @JvmOverloads
-constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)
+constructor(message: String, cause: Throwable? = null) : TerminalApiException(message, cause)

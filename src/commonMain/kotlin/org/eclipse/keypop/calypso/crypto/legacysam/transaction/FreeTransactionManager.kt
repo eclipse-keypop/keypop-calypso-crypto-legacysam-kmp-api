@@ -12,6 +12,7 @@
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
 import org.eclipse.keypop.calypso.crypto.legacysam.GetDataTag
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Free Transaction
@@ -78,7 +79,7 @@ public interface FreeTransactionManager : ReadTransactionManager<FreeTransaction
    * @throws SamRevokedException
    * @since 2.0.0
    */
-  @Throws(SamRevokedException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareVerifySignature(
       commandId: Int,
       data: SignatureVerificationData

@@ -12,6 +12,7 @@
 package org.eclipse.keypop.calypso.crypto.legacysam.transaction
 
 import org.eclipse.keypop.calypso.card.transaction.spi.CardTransactionCryptoExtension
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Legacy SAM API 2.0, Card Transaction Legacy SAM
@@ -38,7 +39,7 @@ public interface CardTransactionLegacySamExtension : CardTransactionCryptoExtens
    * @throws SamRevokedException
    * @since 2.0.0
    */
-  @Throws(SamRevokedException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareVerifySignature(
       commandId: Int,
       data: SignatureVerificationData
